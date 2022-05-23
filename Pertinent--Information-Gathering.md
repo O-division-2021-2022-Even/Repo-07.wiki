@@ -1,6 +1,6 @@
 # Engineering Exploration
 ## Course project data
-### 1.TEAM INFORMATION
+### TEAM INFORMATION
 Welcome to the useless machine project
 
 SL.NO | STUDENT NAME | ROLL NO. | USN | EMAIL
@@ -32,9 +32,11 @@ The PIC microcontroller is the only design used, and the microcontroller version
  
 # GOALS-
 
-# PROPOSE SYSTEM
+# PROPOSED SYSTEM-
 
-# REFERENCE-
+# REFERENCES-
+1 https://duino4projects.com/useless-machine-for-an-existential-quandary/
+2 https://hackaday.com/2011/08/07/most-useless-machine-upgrade-now-with-a-button/
 
 # ELECTRONIC COMPONENTS
 
