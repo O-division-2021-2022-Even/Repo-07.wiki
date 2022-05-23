@@ -1,6 +1,6 @@
 # Engineering Exploration
 ## Course project data
-### Student Information
+### 1.TEAM INFORMATION
 Welcome to the useless machine project
 
 SL.NO | STUDENT NAME | ROLL NO. | USN | EMAIL
