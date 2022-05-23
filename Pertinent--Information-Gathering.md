@@ -35,8 +35,9 @@ The PIC microcontroller is the only design used, and the microcontroller version
 # PROPOSED SYSTEM-
 
 # REFERENCES-
-1 https://duino4projects.com/useless-machine-for-an-existential-quandary/
-2 https://hackaday.com/2011/08/07/most-useless-machine-upgrade-now-with-a-button/
+ https://duino4projects.com/useless-machine-for-an-existential-quandary/
+
+ https://hackaday.com/2011/08/07/most-useless-machine-upgrade-now-with-a-button/
 
 # ELECTRONIC COMPONENTS
 
