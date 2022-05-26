@@ -2,7 +2,7 @@
 ## Course project data
 Welcome to the useless machine project
 
-SL.NO | STUDENT NAME | ROLL NO. | USN | EMAIL
+SL.NO | STUDENT NAME | ROLL NO. | USN | EMAIL`
 -- | -- | -- | -- | --
 01 | SHELDON RODRIGUES | 1511 | 01FE21BCS261 | 01fe21bcs261@kletech.ac.in
 02 | PRAVEEN BALANNAVAR | 1508 | 01FE21BCS258 | 01fe21bcs258@kletech.ac.in
