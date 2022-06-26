@@ -79,8 +79,19 @@
 
 
 # BILL OF MATERIALS
-
-
+| SL.NO.| COMPONENTS | QUANTITY | PRICE |
+|-------|------------|----------|-------|
+|1 |BreadBoard - Half Size| 1 |
+|2 |Arduino Mega 2560 R3| 1 |
+|3 |Standard Gearmotor - 107 RPM (12V)| 2 |
+|4 |Continuous Rotation Micro Servo - FS90R| 1 |
+|5 |Wall Adapter Power Supply - 12VDC 2A| 1 |
+|6 |Current Sensor Module ACS712| 1 |
+|7 |IR Line Track Follower Sensor| 1 |
+|8 |Infrared Flame Detection Sensor| 1 |
+|9 |USB Cable A to B| 1 |
+|10|Jumper Wires Pack - M/M| 1 |
+|11|Jumper Wires Pack - M/F| 1 |
 
 
 
