@@ -5,7 +5,7 @@
 ![DC MOTOR](https://user-images.githubusercontent.com/105001415/175798872-ca51737f-3894-406a-82b2-55340fc2687b.PNG)
 
 ## WHEELS
-
+![image](https://user-images.githubusercontent.com/105001415/175798936-b2dbd0d6-70db-4e5c-b2c7-95c546f1b263.png)
 
 ## IR SENSOR
 ![image](https://user-images.githubusercontent.com/105001415/175798913-a51fcb12-0bcc-4e5e-86fb-09366ededbf5.png)
