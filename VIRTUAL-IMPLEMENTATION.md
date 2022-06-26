@@ -16,6 +16,7 @@
 ## LARGE FLOATING GEARS
 ![large floating gear exploration](https://user-images.githubusercontent.com/105001415/175786252-fb1f6e79-cd1f-445a-949b-ae1edf34d8f7.PNG)
 
+
 ## HOLDER GEARS
 ![TCC 4 large holder gear](https://user-images.githubusercontent.com/105001415/175786573-481df451-65fa-404a-948e-23d8d02e8ff8.PNG)
 
@@ -34,5 +35,14 @@
 ## SERVO MOTOR
 ![image](https://user-images.githubusercontent.com/105001415/175801345-494ca602-4260-4de5-b978-a45addc9de43.png)
 
+## SCREW
+![image](https://user-images.githubusercontent.com/105001415/175801905-22c485e2-6eb5-4bad-ada7-535b64991b11.png)
+
+## BOLT
+![image](https://user-images.githubusercontent.com/105001415/175801935-74678fef-798a-4d22-9be5-d2394363e8fe.png)
+
+
 # CIRCUIT DIAGRAM
 ![image](https://user-images.githubusercontent.com/105001415/175785103-dbc5a45f-402a-48ee-8e40-3a19b88f7beb.png)
+
+
