@@ -43,6 +43,10 @@
 ## BOLT
 ![image](https://user-images.githubusercontent.com/105001415/175801935-74678fef-798a-4d22-9be5-d2394363e8fe.png)
 
+## BASE
+![BASE](https://user-images.githubusercontent.com/105001415/175803210-81967ca5-463a-431d-8070-f4ce33ad0e35.PNG)
+
+
 # ASSEMBLED MODEL
 
 
