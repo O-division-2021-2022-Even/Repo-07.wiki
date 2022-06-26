@@ -31,14 +31,8 @@
 ## PICO SERVO HOLDER
 ![image](https://user-images.githubusercontent.com/105001415/175800166-288246c2-6fd7-4fb7-9ff5-c9c6e3cf87ad.png)
 
-
-
-
-
-
-
-
-
+## SERVO MOTOR
+![image](https://user-images.githubusercontent.com/105001415/175801345-494ca602-4260-4de5-b978-a45addc9de43.png)
 
 # CIRCUIT DIAGRAM
 ![image](https://user-images.githubusercontent.com/105001415/175785103-dbc5a45f-402a-48ee-8e40-3a19b88f7beb.png)
