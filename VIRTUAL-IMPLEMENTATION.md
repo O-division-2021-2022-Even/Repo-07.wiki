@@ -59,7 +59,8 @@
 
 # FLOW CHART
 ## DETECTION OF THE USER
-![image](https://user-images.githubusercontent.com/105001415/176088709-89ea4670-df45-4245-9fc9-30b7be334a1f.png)
+![image](https://user-images.githubusercontent.com/105001415/176089053-c215c041-f645-4da6-beb1-294eebfb0fa3.png)
+
 
 
 ## MAIN FUNCTIONING OF THE MODEL
