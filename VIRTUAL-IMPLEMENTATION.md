@@ -54,8 +54,7 @@
 
 
 # CIRCUIT DIAGRAM
-![image](https://user-images.githubusercontent.com/105001415/175785103-dbc5a45f-402a-48ee-8e40-3a19b88f7beb.png)
-
+![image](https://user-images.githubusercontent.com/105001415/176097170-4c820535-3129-4333-a1cf-0d1fb4d9a614.png)
 
 # FLOW CHART
 ## DETECTION OF THE USER
