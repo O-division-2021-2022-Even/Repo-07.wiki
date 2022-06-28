@@ -2,7 +2,7 @@
 
 
 ## DC MOTOR
-![DC MOTOR](https://user-images.githubusercontent.com/105001415/175798872-ca51737f-3894-406a-82b2-55340fc2687b.PNG)
+![image](https://user-images.githubusercontent.com/105001415/176081985-ed370e18-9d92-47ed-a04b-c3c2edf11ed5.png)
 
 ## WHEELS
 ![image](https://user-images.githubusercontent.com/105001415/175798936-b2dbd0d6-70db-4e5c-b2c7-95c546f1b263.png)
@@ -17,10 +17,10 @@
 ![large floating gear exploration](https://user-images.githubusercontent.com/105001415/175786252-fb1f6e79-cd1f-445a-949b-ae1edf34d8f7.PNG)
 
 ## HOLDER GEARS
-![TCC 4 large holder gear](https://user-images.githubusercontent.com/105001415/175786573-481df451-65fa-404a-948e-23d8d02e8ff8.PNG)
+![image](https://user-images.githubusercontent.com/105001415/176080987-2a5b79d3-f896-47f2-af97-8334a858baa2.png)
 
 ## CANDLE HOLDER
-![candle holder](https://user-images.githubusercontent.com/105001415/175799096-7a5722d7-2b77-4214-943c-cb5fa163483a.PNG)
+![image](https://user-images.githubusercontent.com/105001415/176080161-e9c8e7a7-077e-4819-a443-3e01112886b3.png)
 
 ## HALL EFFECT HOLDER
 ![hall effect holder](https://user-images.githubusercontent.com/105001415/175799512-53c90d78-09e9-4b94-868a-7f112c3b4fe1.PNG)
@@ -29,13 +29,13 @@
 ![main body of motor](https://user-images.githubusercontent.com/105001415/175799841-02fa006a-578c-4963-b01f-7b2279912d93.PNG)
 
 ## AURDINO UNO
-![image](https://user-images.githubusercontent.com/105001415/175802387-a470adb6-b694-4e6c-8f0c-08abb535b1b3.png)
+![image](https://user-images.githubusercontent.com/105001415/176082752-f3e8c0e1-128d-41f0-89e1-940a8fdf5df2.png)
 
 ## PICO SERVO HOLDER
-![image](https://user-images.githubusercontent.com/105001415/175800166-288246c2-6fd7-4fb7-9ff5-c9c6e3cf87ad.png)
+![image](https://user-images.githubusercontent.com/105001415/176081220-01ae87f9-6479-43d9-a280-d04bebfc34ac.png)
 
 ## SERVO MOTOR
-![image](https://user-images.githubusercontent.com/105001415/175801345-494ca602-4260-4de5-b978-a45addc9de43.png)
+![image](https://user-images.githubusercontent.com/105001415/176081646-cdb3094f-3ebd-4a4d-8241-3a005abe54e8.png)
 
 ## SCREW
 ![image](https://user-images.githubusercontent.com/105001415/175801905-22c485e2-6eb5-4bad-ada7-535b64991b11.png)
@@ -44,8 +44,7 @@
 ![image](https://user-images.githubusercontent.com/105001415/175801935-74678fef-798a-4d22-9be5-d2394363e8fe.png)
 
 ## BASE
-![BASE](https://user-images.githubusercontent.com/105001415/175803210-81967ca5-463a-431d-8070-f4ce33ad0e35.PNG)
-
+![image](https://user-images.githubusercontent.com/105001415/176082270-9d308140-740e-4108-a5ce-cebfa888fecb.png)
 
 # ASSEMBLED MODEL
 
