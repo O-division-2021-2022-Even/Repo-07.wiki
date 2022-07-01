@@ -29,7 +29,7 @@
 ![main body of motor](https://user-images.githubusercontent.com/105001415/175799841-02fa006a-578c-4963-b01f-7b2279912d93.PNG)
 
 ## AURDINO UNO
-![image](https://user-images.githubusercontent.com/105001415/176082752-f3e8c0e1-128d-41f0-89e1-940a8fdf5df2.png)
+![ard](https://user-images.githubusercontent.com/105050120/176826736-dc6ccb7b-c802-4c0f-8af4-cb48efbc1242.PNG)
 
 ## PICO SERVO HOLDER
 ![image](https://user-images.githubusercontent.com/105001415/176081220-01ae87f9-6479-43d9-a280-d04bebfc34ac.png)
@@ -46,7 +46,23 @@
 ## BASE
 ![image](https://user-images.githubusercontent.com/105001415/176082270-9d308140-740e-4108-a5ce-cebfa888fecb.png)
 
+##lighter holder
+![lighter holdewre](https://user-images.githubusercontent.com/105050120/176826847-c93a708c-0ac4-4ab4-9363-38a2b442868d.PNG)
+
+##IR sensor for holder
+![lighter sensor](https://user-images.githubusercontent.com/105050120/176827068-cb6f580c-a1c8-48ed-bceb-0670dc8344db.PNG)
+
+##Lighter
+
+![lioghter](https://user-images.githubusercontent.com/105050120/176827136-c782c6c5-2389-416c-8f78-042c699cfadf.PNG)
+
+##melon baller
+![melon](https://user-images.githubusercontent.com/105050120/176827169-826094af-d3f2-45af-8036-8286e2f92fbd.PNG)
+
+
+
 # ASSEMBLED MODEL
+
 
 ![assemble](https://user-images.githubusercontent.com/105050120/176824985-ebea8ab4-ff7e-4681-ae0b-5851c2fbe2b2.PNG)
 
