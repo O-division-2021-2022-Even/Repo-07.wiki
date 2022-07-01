@@ -48,6 +48,7 @@
 
 # ASSEMBLED MODEL
 
+![assemble](https://user-images.githubusercontent.com/105050120/176824985-ebea8ab4-ff7e-4681-ae0b-5851c2fbe2b2.PNG)
 
 
 
