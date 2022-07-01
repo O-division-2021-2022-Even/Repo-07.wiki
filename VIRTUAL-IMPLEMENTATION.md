@@ -57,11 +57,6 @@
 ![image](https://user-images.githubusercontent.com/105001415/176097170-4c820535-3129-4333-a1cf-0d1fb4d9a614.png)
 
 # FLOW CHART
-## DETECTION OF THE USER
-![image](https://user-images.githubusercontent.com/105001415/176089053-c215c041-f645-4da6-beb1-294eebfb0fa3.png)
-
-
-
 ## MAIN FUNCTIONING OF THE MODEL
 ![WhatsApp Image 2022-06-28 at 9 22 35 AM](https://user-images.githubusercontent.com/105050120/176088305-ff372b9d-5580-429d-aefe-24aad8267871.jpeg)
 
