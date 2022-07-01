@@ -58,7 +58,7 @@
 
 # FLOW CHART
 ## MAIN FUNCTIONING OF THE MODEL
-![WhatsApp Image 2022-06-28 at 9 22 35 AM](https://user-images.githubusercontent.com/105050120/176088305-ff372b9d-5580-429d-aefe-24aad8267871.jpeg)
+![Capture](https://user-images.githubusercontent.com/105050120/176824828-7183d4eb-1f7f-4bdd-bbd2-5bbe73632560.PNG)
 
 
 
