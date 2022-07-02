@@ -128,6 +128,12 @@
 |9 |USB Cable A to B| 1 | 200 |
 |10|Jumper Wires Pack - M/M| 1 | 60 |
 |11|Jumper Wires Pack - M/F| 1 | 60 |
+|12|Floating gears| 1 |  |
+|13|Level arm| 1 |   |
+|14|motor gears| 5 |5X
+|15|wooden base| 1|
+|16|Candle|1|
+|17|Candle holder|1|
 
 
 
