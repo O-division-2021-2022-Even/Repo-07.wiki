@@ -92,7 +92,7 @@
 ![image](https://user-images.githubusercontent.com/105001415/176990735-714425ab-bd97-499a-af05-9df2b6fc544f.png)
 
 ## SENSING THE UNIT
-![image](https://user-images.githubusercontent.com/105001415/176992646-d2ac792e-543c-4367-831c-8c619c60dd6e.png)
+![image](https://user-images.githubusercontent.com/105001415/176992996-42f99105-61c7-415a-b2b7-ae28f026a0b5.png)
 
 
 ## MAIN FUNCTIONING OF THE MODEL
