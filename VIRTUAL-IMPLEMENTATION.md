@@ -91,6 +91,10 @@
 ## ENTERTAINMENT UNIT
 ![image](https://user-images.githubusercontent.com/105001415/176990735-714425ab-bd97-499a-af05-9df2b6fc544f.png)
 
+## SENSING THE UNIT
+![image](https://user-images.githubusercontent.com/105001415/176992646-d2ac792e-543c-4367-831c-8c619c60dd6e.png)
+
+
 ## MAIN FUNCTIONING OF THE MODEL
 ![Capture](https://user-images.githubusercontent.com/105050120/176824828-7183d4eb-1f7f-4bdd-bbd2-5bbe73632560.PNG)
 
