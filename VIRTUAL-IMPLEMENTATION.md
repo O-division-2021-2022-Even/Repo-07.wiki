@@ -87,6 +87,10 @@
 ![image](https://user-images.githubusercontent.com/105001415/176097170-4c820535-3129-4333-a1cf-0d1fb4d9a614.png)
 
 # FLOW CHART
+
+## ENTERTAINMENT UNIT
+![image](https://user-images.githubusercontent.com/105001415/176990735-714425ab-bd97-499a-af05-9df2b6fc544f.png)
+
 ## MAIN FUNCTIONING OF THE MODEL
 ![Capture](https://user-images.githubusercontent.com/105050120/176824828-7183d4eb-1f7f-4bdd-bbd2-5bbe73632560.PNG)
 
