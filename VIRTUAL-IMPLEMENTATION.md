@@ -131,7 +131,7 @@
 |12|Floating gears| 1 |  |
 |13|Level arm| 1 |   |
 |14|motor gears| 5 |5X
-|15|wooden base| 1|
+|15|acrylic sheet base| 1|
 |16|Candle|1|
 |17|Candle holder|1|
 
