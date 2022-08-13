@@ -148,7 +148,6 @@
 
 
 
-# MOTOR SIZING 
 
 
 
@@ -166,8 +165,6 @@
 
 
 
-
-# BATTERY SIZING
 
 
 
